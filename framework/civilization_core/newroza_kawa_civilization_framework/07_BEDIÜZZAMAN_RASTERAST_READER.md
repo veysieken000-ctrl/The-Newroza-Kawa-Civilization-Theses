@@ -1,22 +1,9 @@
-Bu nedenle onun yöntemi:
+# Tarihsel kamu sürümü
 
-çatışma değil,
-ikna ve şahitliktir.
-ZANISTARAST BİLİMİ İÇİN SONUÇ
-Zanistarast perspektifinde:
+Bu yol önceki kamu sürümünün uyumluluk bağlantısıdır.
 
-Bediüzzaman = epistemik onarım figürü
-Çünkü:
-bilgi ile imanı çatıştırmaz
-bilimi hakikate bağlar
-bireyi yeniden merkezleştirir.
-SONUÇ
-Bediüzzaman Said-i Kürdî:
-bir siyasi lider değil,
-bir ontolojik tamircidir.
-Rasterast açısından:
+- [Özgün dosya — değiştirilmemiş arşiv baytları](<../../../archive/2026-11-28/snapshot/framework/civilization_core/newroza_kawa_civilization_framework/07_BEDIÜZZAMAN_RASTERAST_READER.md>)
+- [Güncel giriş](../../../current/README.md)
+- [Sürüm ve statü kaydı](../../../CURRENT.json)
 
-O, ahir zamanda bireyin iç merkezini yeniden kuran kişidir.
-Bu yüzden:
-Risale-i Nur çekirdeği kurar
-Newroza Kawa o çekirdekten uygarlık üretir.
+Güncel metin seçimi dosyanın tarihine veya adına göre otomatik yapılmaz; kabul edilmiş sürüm ve kaynak kimliği esas alınır.

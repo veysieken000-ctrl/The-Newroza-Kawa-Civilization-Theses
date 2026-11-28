@@ -1,0 +1,905 @@
+{
+  "schema": "zanistarast.archive-index.v1",
+  "repository": "veysieken000-ctrl/The-Newroza-Kawa-Civilization-Theses",
+  "source_commit": "aea0210ef192cc1a8aa24e9293d55e095634795d",
+  "created_on": "2026-11-28",
+  "classification": "PREVIOUS_PUBLIC_EDITION",
+  "classification_does_not_assert_falsity": true,
+  "source_files": [
+    {
+      "path": ".gitignore",
+      "git_blob": "02eac6989ad65d3fcea222171a83a1348ee0dbd9",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "98d421b793380426ed23d4e609d45ec926bc8e9b",
+      "mode": "100644"
+    },
+    {
+      "path": "Terminology/SOZLUK.md",
+      "git_blob": "bd955ac9817152da6cae695af1e9196a8a668beb",
+      "mode": "100644"
+    },
+    {
+      "path": "aksiyom/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "aksiyom/01_AXIOMS.md",
+      "git_blob": "2a11e7d1a1621092c500b324963b23338a1ed38d",
+      "mode": "100644"
+    },
+    {
+      "path": "aksiyom/02_DEFINITIONS_GLOSSARY.md",
+      "git_blob": "cbc7a36cf4848050a30536d565782aee642c3848",
+      "mode": "100644"
+    },
+    {
+      "path": "aksiyom/03_SCOPE_BOUNDARIES.md",
+      "git_blob": "c4c20e56b404147dd1d4e93812035b9e9cb43012",
+      "mode": "100644"
+    },
+    {
+      "path": "arastirma/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "arastirma/methodology/00_METHOD_RASTERAST_HISTORIOGRAPHY.md",
+      "git_blob": "119168fdee7b11111d0365a556329b61acf5c59a",
+      "mode": "100644"
+    },
+    {
+      "path": "arastirma/methodology/01_SOURCE_HIERARCHY.md",
+      "git_blob": "5f61db4383e2e0c628f6990f6d2033396bf34909",
+      "mode": "100644"
+    },
+    {
+      "path": "arastirma/methodology/02_VALIDATION_TESTABILITY.md",
+      "git_blob": "c39deaf1cdc18b8b69dcf3f3a02a9bfa4b966540",
+      "mode": "100644"
+    },
+    {
+      "path": "arastirma/methodology/03_LIMITATIONS.md",
+      "git_blob": "0c98a7bb04adf674957279c29088e4aa13ea0adc",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/00_front/00_baslik.md",
+      "git_blob": "3c1b7ce01211b591072929d7cfa9a0711a3133a6",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/00_front/01_ACADEMIC_MA",
+      "git_blob": "ae585a5546af77a8adff8432383413051f24071b",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/00_front/02_FOUNDATIONAL-CIVILIZATION-THEOR",
+      "git_blob": "161340c8cee26e2eed54cd6df35b6ce3f63e969a",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/00_front/03_GLOBAL_POSITIONI",
+      "git_blob": "10418ff52a0b7f2b66ab6d73c048247de703e738",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/00_front/04_EXECUTIVE_SUMMARY",
+      "git_blob": "5f39c325e31d34ffdad2a60c6ce84985d603fa93",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/00_front/05_RESEARCH_ROADMAP.md",
+      "git_blob": "213535ba807926669334f8b45b8f78b7cc1a6815",
+      "mode": "100644"
+    },
+    {
+      "path": "cerceve/00_front/06_REPOSITORY_STR",
+      "git_blob": "323b4f1a428fe27f5b458029761943a15ac8f293",
+      "mode": "100644"
+    },
+    {
+      "path": "docs/KURUCU_KANONIK_EHAD_TEK_YEK_2026-10-16.md",
+      "git_blob": "312510036f6c6516468296019b9dff2e489e74a8",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/00_NEWROZA_KAWA_UYGARLIĞI.md",
+      "git_blob": "6db0e0602174bf3767ac6ed24277060897b84895",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/01_LAYERED_EARTH_SKY_MODEL_HEBUN.md",
+      "git_blob": "7409586c2429d3dfd9b4672a116c20441f9003a3",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/02_DIMENSIONAL_STRUCTURE.md",
+      "git_blob": "52dc1a644055f3c76f895421a16d20bfc928b2ee",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/03_TIME_AND_WITNESSI",
+      "git_blob": "75030d0e6e4ff6619f8c7539347111fe89fed373",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/04_CENTER_PERIPHERY_LAW.md",
+      "git_blob": "194ce9f888f69786ba3f073b1a9b4d4fad957f56",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/05_MORAL_COLLAPSE_AND_JUDGMENT.md",
+      "git_blob": "b237ef74ebeaf0439375ce5045584ea399c15659",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/06_RISALE_I_NUR_INDIVIDUAL_PREPARATION.md",
+      "git_blob": "48f06411d03934501ec5da2e899ced38c4034ff2",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/07_BEDIÜZZAMAN_RASTERAST_READER.md",
+      "git_blob": "ff0432e05dbed25966630c25db2f7e49014c3981",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/08_NEWROZA_KAWA_SOCIAL_ARCHITECTURE.md",
+      "git_blob": "86529c388e6e29cbc3e8c076d665c916315fe2b4",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/09_GLOBAL_CELLULAR_WORLD_MODEL.md",
+      "git_blob": "f1a7b05ce8f9ad7e72aabe981d2b7af5f573ff3e",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/10_AHIR_TIME_GLOBAL_COLLAPSE_AND_RASTERAST_EXIT",
+      "git_blob": "028d58c78ac72729ec3c254487f6e31ad3cb339d",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/civilization_core/newroza_kawa_civilization_framework/11_FINAL_ZANISTARAST_SUPER_THEORY.md",
+      "git_blob": "f94193dc386977a22f80f1e0b0218bef6fb49efb",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/economic_layer/mabun/01_Bilginin_Toplumsal_ve_Ekonomik_Düzeni.md",
+      "git_blob": "f816877816e037e084e43b91f205dcddff6a7037",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/economic_layer/mabun/02_MABÛN’UN_BİLİMSEL_KONUMU.md",
+      "git_blob": "7a4848b779f686fd7a84ae0737f94f6fa07b27d6",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/economic_layer/mabun/03_Doğa_Referanslı_Ekonomik_Katmanlar_ve_Medeniyet_Yönetimi.md",
+      "git_blob": "2a16d3934bc4e046cf969db5a863ec7a9964424c",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/economic_layer/mabun/04_BOYUTSAL_YÖNETİM_PRENSİBİ.md",
+      "git_blob": "3ae9fe803593d756d4adda7cb4559710108a7433",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/economic_layer/mabun/05_EKONOMİNİN_MEDENİYETSEL_TANIMI.md",
+      "git_blob": "45752d6c0487ffb51f8fc6f859338b74310132e8",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/00_Bilgi_Tanıklık_ve_Hakika",
+      "git_blob": "ff61e733b6abd6aaf546f195c3d4db0215dc7f44",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/01_BİLGİNİN-TANIMI-VE-SINIFLANDIRILMASI.md",
+      "git_blob": "057b554965ffce58a59ac51b50d3c9feaa56e328",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/01_bilginin_katmanlari.md",
+      "git_blob": "61e2533c717d9dea67291a91246dd8f2e827957b",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/02_AHLAK_VE_HÜKÜM_YASASI.md",
+      "git_blob": "495fdb07b6f218dccec612508e3ba9bf37c99003",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/02_taniklik_yasasi.md",
+      "git_blob": "29394c0a4185878ad09687e702814152df0c06c8",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/03_BİLGİNİN_KATMAN_MODELİ.md",
+      "git_blob": "89a049c34ca19e08fe9801d043864df8ae91bb66",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/03_epistemik_cokus.md",
+      "git_blob": "b58c9ba6f2f553ac17129ed2ab413ace43a0f8c6",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/04_Bilgi_Guc_Ayirimi.md",
+      "git_blob": "c49f67e02094de334be15762ff580f82201866f6",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/04_Sevgi ve_Fıtrat_Temelli_Bilgi_Türleri.md",
+      "git_blob": "3c0923c2d7e153b4977391ace0231876957888e4",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/05_ Bilginin Evrensel_Dongusu.md",
+      "git_blob": "61b9482bbdbbcd2ce421e60af4a792ed6b22d5f8",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/05_Bilgi_Zaman_iliskisi.md",
+      "git_blob": "8c8a39f890338a41996eacd8dbc305a41fee9180",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/06_Bilginin_Matematiksel_Soyutlaması.md",
+      "git_blob": "43bfc85a8c0d9d098ec9c7f3097d9f4dc98ed94b",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/06_Tanikligin_Tarih_Uretmesi.md",
+      "git_blob": "b4f6bfdf56d7b99bda27f284514837abb7b21ff9",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/07_META-SCIENCE_FRAMEWORK.md",
+      "git_blob": "7f9cc9e3690befd924d43aae0793f1e2a37f6125",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/07_Nihai_Dongu_Modeli.md",
+      "git_blob": "c1371e6fd42d2eef75740d259acc53e42c533d06",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/08_Epistemolojik_Aksiyomlar.md",
+      "git_blob": "c1773b30e26203695f9087954c70ca48d8fba28d",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/09_Bilgi_Türlerinin_Nihai_Katman_Modeli.md",
+      "git_blob": "45830f2a4fad7ac1dbff7f7b517994496b312a06",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/10_ Bilginin_Doğrulama_ve_Test_Mekanizması.md",
+      "git_blob": "d6163dc0bb22bf59ca864e7332783a39d2beaeb7",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/11_ Bilginin_Matematiksel_Dongu_Modeli.md",
+      "git_blob": "806f3ac19e0389162003b773535d05091deda3c6",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/12_Bilginin_Toplumsal-Geçişi.md",
+      "git_blob": "e66051fb55364581df4003021c172e0bc8977273",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/epistemology/zanabun/13_Nihai_Epistemolojik_Sonuç.md",
+      "git_blob": "b8ca5168c48cf8e82751eb7ae6dce5a117ab0192",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/00_GİRİŞ/00_ONTOLOJİK_TANIM.md",
+      "git_blob": "11dd894d4049392a0a49a48b615db564dc1f5a84",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/00_GİRİŞ/01_YER_GÖK_KAVRAMI.md",
+      "git_blob": "f3dfd87a5b53ee41d40e4c17df2b3aac97219fad",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/01_KATMANLAR/00_YER_KATMANLARI.md",
+      "git_blob": "e474cdb0c2df1d021f4f8dbf81af2d907069f957",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/01_KATMANLAR/01_GÖK_KATMANLARI",
+      "git_blob": "0930377ca00e7e44af1c20eb4bb28eaa450c07b0",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/01_KATMANLAR/02_MERKEZ_ÇEVRE_YASASI.md",
+      "git_blob": "781a18c0f968891cba0c908e355f382362c41a80",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/01_KATMANLAR/03_ARS, İSTİVA VE DÜZEN.md",
+      "git_blob": "773c8e01681c6eb816dc075771c13e199268cae5",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/02_ÖZ_NEFS_RUH/00_Nefs Katmanı.md",
+      "git_blob": "4fea9b3af30026c785d56ec260b995be8e875ccb",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/02_ÖZ_NEFS_RUH/01_Ruh Katmanı.md",
+      "git_blob": "216514eba5f4352b5d648f07fecb30fffd15d743",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/02_ÖZ_NEFS_RUH/02_İnsanın Katmanlı Yapısı.md",
+      "git_blob": "7156e50d92e51851523eb9b48e94cba248550ce6",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/03_ZAMAN_BOYUT/00_Zamanın Ontolojisi.md",
+      "git_blob": "4c7fea600752415f9eaca8b657cb66fa8f23a9a8",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/03_ZAMAN_BOYUT/01_Boyutlar Modeli",
+      "git_blob": "557e45edd53c849d5c3a2ef32beb541e04f15bd9",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/03_ZAMAN_BOYUT/02_Tanıklık ve Zaman.md",
+      "git_blob": "05a3db73ff0df986ba6f03583de55774e2f959eb",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/03_ZAMAN_BOYUT/03_Zamanın Kapanışı Modeli.md",
+      "git_blob": "1841191a9777f6d638d098e6dcccacf89034b1de",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/04_MEKÂN_VE_HÜKÜM/00_Merkez–Çevre Modeli.md",
+      "git_blob": "e2c3e283d43078d45e8d8a7212db807633f4634b",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/04_MEKÂN_VE_HÜKÜM/01_Mekân–Hüküm İlişkisi.md",
+      "git_blob": "2a4fae44190c95ac7894ba427492268f39173101",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/04_MEKÂN_VE_HÜKÜM/02_Merkezin Kayması.md",
+      "git_blob": "1b7573b3b6245b267c9fea58e4a80424f71d4a01",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/04_MEKÂN_VE_HÜKÜM/03_Merkezden Çevreye Dönüş.md",
+      "git_blob": "9ba02bfc3de67a0eb4164ae6f7807cbaff4e24a0",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/05_DOLAŞIM_DÜZENİ/00_Varlığın Dolaşımı.md",
+      "git_blob": "134f543d59d6f47bfbe5a96a9b67ae8e76e28612",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/hebun_ontology/05_DOLAŞIM_DÜZENİ/01_Ekonomik Denge.md",
+      "git_blob": "a058a567d484ec35131fdc51962e89f138abf18a",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/meta_science/zanistarast/01_Meta-Science_Framework.MD",
+      "git_blob": "b6ae4e0adee67ab0459df5773facf746bc01179b",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/meta_science/zanistarast/02_Meta-Science_Aksiyomlar.md",
+      "git_blob": "5b6b65ad57f14d6b3abe7db462a871a1ebbc9a5d",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/meta_science/zanistarast/03_ Bilimin_Birleşik_Matematiksel-Modeli.md",
+      "git_blob": "370aedabb95e49fd47a720ce6b72eda6cc2e16b6",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/meta_science/zanistarast/04_ Nihai_Onto-Epistemik-Sonuç.md",
+      "git_blob": "fde6e8230ef6d78978457816ea84dbf3f7026697",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/00_hebun_tez",
+      "git_blob": "69ad3ab63a60a8df2f24230b6cf752812373465e",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/01_RESEARCH_ARCHITECTURE.md",
+      "git_blob": "fdd3b678b564f9d42f21b51acbd06dd1cf39731e",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/02_THEORETICAL_FRAMEWORK.md",
+      "git_blob": "4f06fd7fcd6be9b279da54073cb02d1d8a01e513",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/03_ SCIENTIFIC_TESTABILITY_FRAMEWORK.md",
+      "git_blob": "64e98fec0668e9aeb8b8719373279a750254e551",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/04_Araştırma_Metodolojisi.md",
+      "git_blob": "89fca4d73d5ad4aa1bc62da0e498457b45c2e99c",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/05_ONTOLOGICAL_STRUCTURE_OF_EXISTENCE.md",
+      "git_blob": "48a2cff6b2914d49836958ba3a6f9ed62f49a39a",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/06_BOYUTSAL_GENİŞLEME_İLKESİ.md",
+      "git_blob": "ce7d842aa381a90d38a29353c80c07415ecbd76a",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/07_YAPISAL_BENZEŞME_İLKESİ.md",
+      "git_blob": "639400b629dc500e6be9554b35478dca47baea04",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/08_COMPRESSION LAW.md",
+      "git_blob": "1066966e561ebf2235a69c9e8af0f25a87fb7a04",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/08_ONTOLOGICAL_COMPRESSION_LAW.md",
+      "git_blob": "f2021380d763bd2d014147dfb8b0647da270ba90",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/09_METHODOLOGY.md",
+      "git_blob": "1d11731732e67158f84ccbfc2260e85b7389fbb9",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/10_DIMENSIONAL_ONTOLOGY_MODEL.md",
+      "git_blob": "b8d84d4181123dcc5aae6725002d49ceec33c7de",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/11_ZANISTARAST_SYNTHESIS.md",
+      "git_blob": "2f8229ad70598921ebd12439302c0465e46995c1",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/12_FORMAL_STRUCTURAL_MODEL.md",
+      "git_blob": "9efdf60fdbe9452add565a4d7ff2caae0ed56d7b",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/13_MATHEMATICAL_ABSTRACTION_&_ONTOLOGICAL_FORMULAS.md",
+      "git_blob": "1d51e54de076203da0e507e5db0e97eccbd96e3e",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/14_Ontolojik_Katmanların_Matematiksel_Modeli.md",
+      "git_blob": "b9b91df365dfac5eeb455bdbaa2c011bcdbb901c",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/14_Validation Layer.md",
+      "git_blob": "19d971078a0874a4cf022bec59a5d9949136778d",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/14_ZANISTARAST_SCIENTIFIC_PARADIGM.md",
+      "git_blob": "a700ddcfbf90ef1e0f4e69643963514b502f8e5f",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/15_EPISTEMOLOGICAL_CONSEQUENCES.md",
+      "git_blob": "59b88caf6bb3ddc159df328588687aec1500b610",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/16_ EVRENSEL_4+1_MODELİ.md",
+      "git_blob": "f41750da04d39b46990b14c7db25df1f2053e4e1",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/17_Mikro_ve_Makro_Ayrımı.md",
+      "git_blob": "c8174908e20305d15ce26af2a1acd4c0cd44584c",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/18_Esmâ_EHAD_VE_BOYUTSAL_KORUNUM_İLKESİ.md",
+      "git_blob": "ad263c59353954fd39471e6737168a94a5755d4f",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/19_ESM_ EHAD_VE_BİLGİNİN_İŞLENMESİ.md",
+      "git_blob": "5d1149918c0a69ee960fe0acdb4514bf489d085b",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/20_Kozmik_Düzeyde_Dönüşüm_Problemi.md",
+      "git_blob": "c8d5bb5ae59a97921a77252c412ce7b0e8adc767",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/21_ÜST_SİSTEM_İLKESİ_VE_BOYUTSAL_GENİŞLEME.md",
+      "git_blob": "f326866c3e21c837b803b50c861de0662e228e7c",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/22_ EHAD_MODELİ_VE-6+1_ONTOLOJİK_BÜTÜNLÜK.md",
+      "git_blob": "b79eecdc28b18884dc8ff1cd8ea97ef515d6b734",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/23_BİLGİ,_KANUN_VE_ZİHİN_İLİŞKİSİ.md",
+      "git_blob": "87bc64dd085098f3518c33a4e0caf046f3880fba",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/24_BOYUTSAL_SÜREKLİLİK_VE_KAPSAMA -LKESİ.md",
+      "git_blob": "311e9742977d74b274da519b8e11f31ff50de9ac",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/25_KOZMİK_DÖNÜŞÜM_MEKANİZMASI.md",
+      "git_blob": "054a6bdf3e65342162b7a427be9b9393196900bd",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/26_ZİHİN,_AHLAK_VE_KOZMİK_YANSIMA.md",
+      "git_blob": "c923742be7753bed86814959f024fa5e80b2af12",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/27_BOYUTSAl_MODELİN_ONTOLOJİK-DÜZENLENMESİ.md",
+      "git_blob": "01dbb2a0bed1a1d70f306b4fbac7f35ea9512d4d",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/28_ONTOLOJİK_İKİLİ_SİSTEMİN_TAMAMLANMASI.md",
+      "git_blob": "1a60b6c2bf0ca008966ac5cb890301e39680ee60",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/29_MATEMATİKSEL_MODEL.md",
+      "git_blob": "5e757c87a9dcff74f93188b3544ad2fef8696479",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/30_ MASTER_EQUATION.md",
+      "git_blob": "4fd51d50018eb1775aafcef1ac277f8a3655795b",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/31_ONTOLOGICAL_AXIOMS.md",
+      "git_blob": "5a79c4df4309bc3b1f63a84309ed934e96fe23cd",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/32_SCIENTIFIC_MODEL_INTEGRATION.md",
+      "git_blob": "b4cf5f44592e1b8fd98826dafa11a09e158e9cf6",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/33_Nihai_Sistem_Sentezi.md",
+      "git_blob": "bec3a2cca7387a2c3639f46488752438566c9271",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/34_Ontolojik_Sonuçlar.md",
+      "git_blob": "584f818f8fcc18c3f48e5eaa79fa430750e15c45",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/ontology_core/hebun_ontology_thesis/35_Tez_Kapanışı.md",
+      "git_blob": "5fed88b3a22a1f917ae7bbcdc780f06928dc2b15",
+      "mode": "100644"
+    },
+    {
+      "path": "framework/transitions/ontology_to_framework/00_GECIS_KAPISI.md",
+      "git_blob": "99baa7fa993401d149293bf007692fdc2ea38ec3",
+      "mode": "100644"
+    },
+    {
+      "path": "makaleler/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "modeller/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization/00_PERIODIZATION_ENGINE.md",
+      "git_blob": "4cdffde22769d81a960cefd616e277edfa54a180",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization/01_CENTER_PERIPHERY_MODEL.md",
+      "git_blob": "4442c68c5891ed8c8ce3ef00ab09fbfb95408a29",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization/02_WITNESSING_MODEL_ZANABUN.md",
+      "git_blob": "e0cd34f3958c970787938290fd9cd619cd917fd5",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization/03_MORAL_JUDGMENT_CYCLE.md",
+      "git_blob": "a1f440397a73537b211408e2e051b29bd639c68c",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization/04_COLLAPSE_EXIT_MODEL.md",
+      "git_blob": "57f9198431c278f9a8bcc312cfdf668d75c427a1",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/01_NEDEN_MABÛN.",
+      "git_blob": "47d90dec81ef008239703a791008cd61afa9f5f1",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/02_mulkiyet_sorunu.",
+      "git_blob": "d0dec287d400129a05c3bc1d9c612c8119bc7250",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/03_PARA_VE_DEGER_AYİRİMİ.md",
+      "git_blob": "8268d478c825104cb258329c178674f412326b31",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/04_PAYLASİM_YASASİ.m",
+      "git_blob": "9b0bdef6b5461346a9c882ad7d02dd80c1536557",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/05_YEREL_URETİM_DENDESİ.m",
+      "git_blob": "05c452ff0a800fbca9eff811867d9b27ab488645",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/06_EKONOMİK_CUKUS.md",
+      "git_blob": "6b7c6128cc7abb32c8b5ce27f3442d6b01c4dcf4",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/07_MABUNDA_OZGURLUK_İLKESİ",
+      "git_blob": "5406716fd733c62cef294d160020a45a6d2e1a26",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/08_KURESEL_MABUN",
+      "git_blob": "3c4d2feddca0e849275d1dfaa4843fbfc1003620",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/09_DOLASİM_VE_AHLKA",
+      "git_blob": "a6c9d4eb247d879c074fb0fceb7c48299e88051a",
+      "mode": "100644"
+    },
+    {
+      "path": "models/civilization_model/mabun_system/10_MABUN_NİHAİ_MODE",
+      "git_blob": "0ae8d0129d9725697a10589dd4c383cb04666db8",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/backmatter/00_CONCLUSION.md",
+      "git_blob": "f75693c736dae6c7dffd5d02f6c0309a7c62627c",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/backmatter/01_CONTRIBUTION.md",
+      "git_blob": "5e7582bc30a8b9d0655e6ce931e3b2fb08369f93",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/backmatter/02_BIBLIOGRAPHY.md",
+      "git_blob": "8983ed98cc3e12b7b314267327d5aa543ba56dea",
+      "mode": "100644"
+    },
+    {
+      "path": "papers/backmatter/03_NOTES_APPENDIX.md",
+      "git_blob": "1e649a3326953f7cab4829727220e39d5e013fb4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/case-studies/00_ISLAM_HISTORY_CENTER_SHIFTS.md",
+      "git_blob": "d256295f53a1abb441445f837e8a82804d24862c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/case-studies/01_EUROPE_CENTER_SHIFT.md",
+      "git_blob": "d9f0ce4608e61eda531e5d03913c2ce8a9829bb0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/case-studies/02_POSTMODERN_ONTOLOGY.md",
+      "git_blob": "80f339174e3373292766889e76743a5ea60c31aa",
+      "mode": "100644"
+    },
+    {
+      "path": "research/case-studies/03_AHIR_TIME_DIAGNOSIS.md",
+      "git_blob": "a428f4b71e12cc0e98c5f5f7a1b5f6385d91cc6f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/case-studies/04_BEDIUZZAMAN_TAJDID.md",
+      "git_blob": "7c228259144f058dd1bdd2eca89d28ac8bf6dde5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/case-studies/05_KURDISTAN_RASTERAST_HISTORY.md",
+      "git_blob": "fc58c136cc4a1b0bad287aecd9b069d19ddd6c3c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/00_CREATION_TO_ADAM.md",
+      "git_blob": "dc92d70f1d576c0203fee31891ba7660ea5d06a4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/01_ADAM_TO_NOAH.md",
+      "git_blob": "c180230e85cf67abb0d5ec8ee6c701305a4fae54",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/02_ABRAHAM_TO_MOSES.md",
+      "git_blob": "734926f577893160b127aa79ae203f7c05084989",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/03_MOSES_TO_DAVID_SOLOMON.md",
+      "git_blob": "6e90039c482d0e50978308baf7a337cc655aeb42",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/04_JESUS_TO_MUHAMMAD.md",
+      "git_blob": "3c352014ccc774901d2b01bdd85dba40fa09136d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/05_MEDINA_TO_UMAYYADS.md",
+      "git_blob": "9d6af58c1f0f85ae4a891a74bef0ce169983befb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/06_ABBASIDS_TO_BAGHDAD.md",
+      "git_blob": "0d6a2c749fc56d5d62c259e888c4abc4b87bb0c7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/07_CAIRO_TO_OTTOMAN.md",
+      "git_blob": "8c0fccd4d067bacd8d0cbc919c2b18b223fdc712",
+      "mode": "100644"
+    },
+    {
+      "path": "research/history/08_POST_OTTOMAN_TO_NOW.md",
+      "git_blob": "4a711e97a2c8ec5776ed92d476b61a027eb4ddd5",
+      "mode": "100644"
+    },
+    {
+      "path": "sistem/.gitkeep",
+      "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644"
+    },
+    {
+      "path": "system/governance/Hebun_Yönetim_Modeli/00_Çekirdek_Yapı_ve_Ontolojik_Merkez.md",
+      "git_blob": "62df26e7347fa1094efa53c3d5e6e51dfba09006",
+      "mode": "100644"
+    },
+    {
+      "path": "system/governance/Hebun_Yönetim_Modeli/01_HEBUN_GOVERNANCE_CORE_MODEL.md",
+      "git_blob": "3b1307508cdf2fe4605075f72a78749ba4b1a353",
+      "mode": "100644"
+    },
+    {
+      "path": "system/governance/Hebun_Yönetim_Modeli/02_HEBUN_GOVERNANCE_MODEL_B_EXPANSION.md",
+      "git_blob": "8bc80e901e975d972d00f37aaa9221aadb6bbbc0",
+      "mode": "100644"
+    },
+    {
+      "path": "system/governance/Hebun_Yönetim_Modeli/03_HEBUN_GOVERNANCE_MODEL_C_ANTI_EMPIRE.md",
+      "git_blob": "706a20ead26594e3ddffdd4a030a61e326e6fb75",
+      "mode": "100644"
+    },
+    {
+      "path": "system/governance/Hebun_Yönetim_Modeli/04_HEBUN_GOVERNANCE_MODEL_D_CONTINUITY.md",
+      "git_blob": "32ca633dc98c12ef53b2a6993afa5c4914d3f930",
+      "mode": "100644"
+    },
+    {
+      "path": "system/governance/Hebun_Yönetim_Modeli/05_HEBUN_GOVERNANCE_MODEL_E_ZANISTARAST.md",
+      "git_blob": "be84184dfc5ede5383385547ec9492f25d83c79b",
+      "mode": "100644"
+    },
+    {
+      "path": "system/governance/Hebun_Yönetim_Modeli/06_HEBUN_GOVERNANCE_MODEL_F_NEWROZA_KAWA_CIVILIZATION.md",
+      "git_blob": "a0aa451cb65ca42f0d484546ae716d3597ddcfe1",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/HEBUN_VAROLMANI",
+      "git_blob": "859cf0725c2b302311f858f470c3476b6a24513c",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ZANISTARAST_HISTORY_THEORY.md",
+      "git_blob": "90be4ef1ceccd8a72e5143211a1548fa587eb184",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/01_İNSAN-NEDEN_ARA-VARLIKTIR.md",
+      "git_blob": "cbee991ae9867a886f872d0406bc5e245cda5729",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/02_Rahimden-Yıldızlara-Aynı-Düzen.md",
+      "git_blob": "608256bc9304eaa0ef09062f0ede8676fd8c36b3",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/03_NEDEN_7_KAT.md",
+      "git_blob": "26c2fd8bce36e93969fdb4fa04a9b9cf0072798b",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/04_YER_NEDEN_ÖZ’ÜN_ETKİ_ALANIDIR.md",
+      "git_blob": "06e226ce9b9039d15f44447459fd2033b23952bc",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/05_AHLÂK BOYUTU.md",
+      "git_blob": "8045bea4ead6d4b01eb0f646b4a4fed1b9081ea4",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/06_KÖPRÜ_VARLIK.md",
+      "git_blob": "a779cc7157975c7b146de5a041b81d8ceededabf",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/07_ALTINCI_BOYUT_AHİRET.md",
+      "git_blob": "bafb0fbf9e46a16a6d0fa6f3bd3178a9221f0981",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/07_HEBÛN_SİSTEMİNİN-TAM_KAPANİSİ.md",
+      "git_blob": "de543eb9ea5d30a28efd184a7634a498ec525418",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/08_NİHAİ_SEMASI.md",
+      "git_blob": "1270b1f7284e1b1dbcaf212e89576c1e9943d162",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/09_hebun_katmanlı_duzenin_kilit_cumleleri.md.md",
+      "git_blob": "ca1e6038f27e0d67d14755e6465ccdee77714337",
+      "mode": "100644"
+    },
+    {
+      "path": "theories/ontoloji/hebun_final_layer/10_sistemin_kapanisi.md",
+      "git_blob": "623c12031c7a9986c6640e9d612b79cf7dd2ae0a",
+      "mode": "100644"
+    }
+  ]
+}
